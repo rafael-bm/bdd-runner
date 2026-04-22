@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.coverage
+.coverage.*
+htmlcov/
+
+# Packaging/build artifacts
+*.egg-info/
+build/
+dist/
+
+# Test and browser automation output
+out/
+test-results/
+playwright-report/
+
+# IDE/editor files
+.idea/
+*.iml
+.vscode/
